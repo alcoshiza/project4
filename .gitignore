@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+data/report.json
+cat_cafe_simulator/
+exam_python/
